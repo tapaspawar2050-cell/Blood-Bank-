@@ -1,0 +1,35 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>🩸Blood Bank Management</title>
+    <link href="site.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="header">
+            <h1>🩸Blood Bank Management System</h1>
+            <nav>
+                <asp:HyperLink NavigateUrl="Home.aspx" Text="Home" runat="server" />
+                <asp:HyperLink NavigateUrl="AboutUs.aspx" Text="About Us" runat="server" />
+                <asp:HyperLink NavigateUrl="LifeSavingContacts.aspx" Text="Life Saving Contacts" runat="server" />
+                <asp:HyperLink NavigateUrl="DonorRegistration.aspx" Text="Donor" runat="server" />
+                <asp:HyperLink NavigateUrl="AcceptorRegistration.aspx" Text="Request" runat="server" />
+                <asp:HyperLink NavigateUrl="AdminLogin.aspx" Text="Admin" runat="server" />
+                <asp:HyperLink NavigateUrl="ContactUs.aspx" Text="Contact Us" runat="server" />
+                <asp:HyperLink NavigateUrl="Dashboard.aspx" Text="Admin Dashboard" runat="server" />
+                
+            </nav>
+
+        </header>
+
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+
+        <footer class="footer">
+            <p>&copy; ©©2025 Blood Bank Management</p>
+        </footer>
+    </form>
+</body>
+</html>

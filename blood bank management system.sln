@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "ICT_BloodBank", "http://localhost:62382", "{095D33BD-9AF7-E87D-D7E2-26ED2EE38589}"
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "true"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_62382"
+		Debug.AspNetCompiler.PhysicalPath = "..\Documents\My Web Sites\ICT_BloodBank\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_62382\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_62382"
+		Release.AspNetCompiler.PhysicalPath = "..\Documents\My Web Sites\ICT_BloodBank\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_62382\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "..\Documents\My Web Sites\ICT_BloodBank\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{095D33BD-9AF7-E87D-D7E2-26ED2EE38589}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{095D33BD-9AF7-E87D-D7E2-26ED2EE38589}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C86F6981-1E5D-4CC0-9098-2DA5B1C99DD1}
+	EndGlobalSection
+EndGlobal
